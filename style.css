@@ -1,0 +1,32 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+}
+
+.sidebar {
+    flex: 7;
+    background-image: url("./Images/halie-west-25xggax4bSA-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.main-content {
+    flex: 13;
+    background-color: ghostwhite;
+}
+
+.image {
+    height: 600px;
+    width: 250px;
+}
