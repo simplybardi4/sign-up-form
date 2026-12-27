@@ -19,6 +19,8 @@ body {
     background-image: url("./Images/halie-west-25xggax4bSA-unsplash.jpg");
     background-size: cover;
     background-position: center;
+
+    position: relative;
 }
 
 .main-content {
@@ -26,7 +28,12 @@ body {
     background-color: ghostwhite;
 }
 
-.image {
-    height: 600px;
-    width: 250px;
+.logo {
+    display: flex;
+    height: 100px;
+
+    position: absolute;
+    top: 100px;
+    left: 50px;
+    
 }
